@@ -1,0 +1,7 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+schema_version: 1
+items:
+- id: vcp-confirmation-regime-note
+  skill: vcp-screener
+  proposal: annotate pivot confirmation with the active market regime
+  severity: minor

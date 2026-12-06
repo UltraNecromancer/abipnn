@@ -1,0 +1,10 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+"""Shared fixtures for Skill Integration Tester tests"""
+
+import os
+import sys
+
+# Add scripts directory to path so modules can be imported
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
+# Add tests directory to path so helpers can be imported
+sys.path.insert(0, os.path.dirname(__file__))

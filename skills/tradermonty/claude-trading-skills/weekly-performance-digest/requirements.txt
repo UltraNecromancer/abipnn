@@ -1,0 +1,4 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+# Runtime dependencies for standalone .skill installs (issue #330).
+# Verified by scripts/check_skill_deps.py.
+PyYAML>=6.0

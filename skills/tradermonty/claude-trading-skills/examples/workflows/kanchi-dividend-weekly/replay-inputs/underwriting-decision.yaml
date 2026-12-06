@@ -1,0 +1,10 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+human_approved: true
+expected_actionable:
+  - EXMPL
+  - EXMPLB
+  - EXMPLC
+expected_excluded:
+  - EXMPLD
+  - EXMPLX
+sop_profile: balanced
